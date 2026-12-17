@@ -72,6 +72,7 @@ Yeh single-run lab results hain; reports mein real-user field data `No Data` tha
 - [x] Confirmed offers aur equal repair/course priority ke mutabiq draft keyword-to-page map banaya in [SEO_KEYWORD_MAP.md](./SEO_KEYWORD_MAP.md).
 - [x] Unoffered services aur Pakistan-wide repair claims ko draft se exclude kiya.
 - [x] Owner ne draft keyword map approve kiya.
+- [x] Online PCB training intent ko Home/Courses titles, copy aur FAQ mein naturally strengthen kiya; Google rankings abhi verify nahi huin.
 
 **Pending**
 

@@ -1,8 +1,8 @@
 const seoMetadata = {
   "/": {
-    title: "PCB Repair Training in Lahore & Online | Zainab PCB",
+    title: "PCB Repair Training Online & in Lahore | Zainab PCB",
     description:
-      "Learn hybrid inverter and inverter AC PCB repair online or in person in Lahore. Join two-month practical courses at Zainab PCB Repairing & Training.",
+      "Join online PCB repair training for hybrid inverter and inverter AC PCBs, or learn in person in Lahore. Online courses are available to students in Pakistan and overseas.",
   },
   "/about": {
     title: "About Zainab PCB Repairing & Training | Lahore",
@@ -12,7 +12,7 @@ const seoMetadata = {
   "/courses": {
     title: "PCB Repair Courses in Lahore & Online | Zainab PCB",
     description:
-      "Compare two-month hybrid inverter and inverter AC PCB repair courses, available online and in person in Lahore. Contact Zainab PCB about admissions.",
+      "Explore PCB repair training online or in person in Lahore. Compare two-month hybrid inverter and inverter AC PCB courses, with online study available in Pakistan and overseas.",
   },
   "/courses/hybrid": {
     title: "Hybrid Inverter Repair Course Lahore & Online | Zainab PCB",

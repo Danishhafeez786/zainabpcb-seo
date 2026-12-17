@@ -62,9 +62,9 @@ const faqData = [
   },
   {
     id: 11,
-    question: "Are PCB repair courses available online?",
+    question: "Can I take PCB repair training online?",
     answer:
-      "Yes. Hybrid inverter and inverter AC PCB repair training is available online as well as in person in Lahore. Contact us to discuss the course format and enrollment.",
+      "Yes. PCB repair training online is available for our hybrid single-phase inverter and inverter AC PCB courses. Online courses are available to students in Pakistan and overseas; in-person training is in Lahore. Contact us to discuss the course format and enrollment.",
   },
 ];
 

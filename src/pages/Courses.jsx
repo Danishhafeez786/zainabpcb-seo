@@ -10,12 +10,13 @@ const Courses = () => {
               Zainab PCB Repairing &amp; Training
             </p>
             <h1 className="mt-5 text-4xl font-bold leading-tight sm:text-5xl">
-              PCB Repair Training Courses in Lahore
+              PCB Repair Courses in Lahore &amp; Online
             </h1>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300">
-              Explore practical training in hybrid single-phase inverter repair
-              and inverter AC PCB repair. Contact us for current course
-              schedules, duration, and admission details.
+              Explore PCB repair training online or in person in Lahore. Compare
+              our hybrid single-phase inverter and inverter AC PCB repair
+              courses, and contact us to discuss the course format and
+              enrollment.
             </p>
           </div>
         </div>

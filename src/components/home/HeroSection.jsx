@@ -57,8 +57,9 @@ const HeroSection = () => {
             </p>
 
             <p className="mt-3 max-w-2xl text-base leading-7 text-slate-600">
-              Choose in-person PCB repair training in Lahore or online
-              training. Contact us to ask about course options and enrollment.
+              Choose PCB repair training online for hybrid inverter and
+              inverter AC PCBs, or study in person in Lahore. Online courses
+              are available to students in Pakistan and overseas.
             </p>
 
             {/* Features */}
