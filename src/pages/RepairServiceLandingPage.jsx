@@ -217,6 +217,14 @@ const RepairServiceLandingPage = ({ service }) => {
           >
             {service.courseLinkText}
           </Link>
+          {service.articlePath && (
+            <Link
+              className="font-semibold text-blue-700 hover:text-blue-900"
+              to={service.articlePath}
+            >
+              {service.articleLinkText}
+            </Link>
+          )}
         </div>
       </section>
     </div>

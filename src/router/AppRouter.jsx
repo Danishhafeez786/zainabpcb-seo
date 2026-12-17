@@ -13,6 +13,7 @@ import HybridCourse from "../pages/courses/HybridCourse";
 import ACPcbCourse from "../pages/courses/ACPcbCourse";
 import RepairServiceLandingPage from "../pages/RepairServiceLandingPage";
 import { repairLandingPages } from "../data/repairLandingPages";
+import HybridInverterPcbFaultSigns from "../pages/blog/HybridInverterPcbFaultSigns";
 
 const AppRoutes = () => (
   <Routes>
@@ -33,6 +34,10 @@ const AppRoutes = () => (
         element={
           <RepairServiceLandingPage service={repairLandingPages.inverterAc} />
         }
+      />
+      <Route
+        path="blog/hybrid-inverter-pcb-fault-signs"
+        element={<HybridInverterPcbFaultSigns />}
       />
       <Route path="gallery" element={<Gallery />} />
       <Route path="feedback" element={<Feedback />} />

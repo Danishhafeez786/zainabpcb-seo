@@ -25,7 +25,7 @@ const Footer = () => {
           YouTube
         </a>
         <a
-          href={businessInfo.mapUrl}
+          href={businessInfo.googleBusinessProfileUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="hover:text-white"

@@ -74,7 +74,7 @@ Yeh single-run lab results hain; reports mein real-user field data `No Data` tha
 
 - [ ] Keyword Planner mein search volume/competition validate karna; Search Console query data milne par map update karna.
 
-### Step 4 — Dedicated repair landing pages: **In progress; implemented locally**
+### Step 4 — Dedicated repair landing pages: **Complete; live verified**
 
 **Complete**
 
@@ -83,22 +83,35 @@ Yeh single-run lab results hain; reports mein real-user field data `No Data` tha
 - [x] Har page par service-specific FAQs, call/WhatsApp CTAs, contact/service links, aur related course links add kiye.
 - [x] Repair coverage Lahore tak rakhi; hybrid inverter scope single-phase tak wazeh ki; unconfirmed prices, warranty, supported brands, ya turnaround promises nahi kiye.
 - [x] `npm run build` pass hua. Dono pages ka local 390px mobile check pass: ek H1, no horizontal overflow, 4 FAQs aur phone/WhatsApp CTAs ke valid destinations.
-
-**Pending**
-
-- [ ] Owner se implementation review/approval lena; us ke baad hi commit/push karna.
-- [ ] Deploy ke baad dono URLs, canonical/title/description, sitemap aur internal links live verify karna.
+- [x] Live URLs `200` return karte hain; dono page titles aur canonical URLs verify kiye, aur live sitemap mein dono entries maujood hain.
 
 ### Baqi roadmap steps
 
 - **Step 1 — In progress:** Search Console sitemap status aur available baseline pending.
 - **Step 2 — In progress:** technical checks, deployment aur mobile lab baseline verify ho gaye; real-user Core Web Vitals data pending.
 - **Step 3 — In progress:** draft map approve ho gaya; keyword metrics pending.
-- **Step 4 — In progress:** do dedicated repair pages locally implemented; owner review aur deployment verification pending.
-- [ ] **Step 5 — Local trust aur supporting content:** Business Profile, asli photos/reviews, service FAQs aur useful article.
+- **Step 4 — Complete:** do repair landing pages live, sitemap mein listed, aur title/canonical ke saath verify kiye.
+- **Step 5 — In progress:** safety-led article draft aur website profile link update ho gaye; Google Business Profile cleanup aur owner-provided proof pending.
 - [ ] **Step 6 — Measurement aur iteration:** indexing, organic enquiries, mobile performance aur aglay 90 din ka review.
 
-**Abhi ka next action:** Keyword Planner se volume/competition validate karna. Step 1 ka sitemap/baseline aur Step 2 ka real-user field data bhi pending hain.
+### Step 5 — Local trust aur supporting content: **In progress; article drafted locally**
+
+**Complete**
+
+- [x] Training FAQs aur repair FAQs alag rakhe; repair FAQs dedicated repair pages par hain.
+- [x] Hybrid inverter PCB fault signs par safety-led article draft banaya; DIY board testing steps ya har symptom ko PCB fault qarar nahi diya.
+- [x] Article ka route, metadata, canonical generation, sitemap entry, aur hybrid repair page se internal link add kiya.
+- [x] Website footer ka Google Business Profile link coordinates-based Maps search ki bajaye profile URL par set kiya.
+
+**Pending**
+
+- [ ] Owner/technician article content review aur approval kare.
+- [ ] Profile share URL Google Search par redirect hua aur query mein “Inverter UPS” aur “Fridge Kit” terms the; listing details independently inspect nahi ho sakin. Owner ne confirm kiya ke UPS aur fridge-kit repair offer nahi hoti; profile ka name verified business name se match karein aur yeh unsupported services remove karein. Profile ko owner account se manually update karna hoga.
+- [ ] Owner Google Business Profile par business name, address, phone, hours, categories, service list, website link, aur map pin verify/correct kare.
+- [ ] Asli repair/workshop photos aur permission ke saath genuine repair-customer reviews dein. Existing student feedback ko repair testimonial ke taur par use na karein.
+- [ ] Approval/deploy ke baad article, footer profile link, aur sitemap ko live verify karein.
+
+**Abhi ka next action:** Step 5 article/profile-link changes review karna; GBP account, real photos aur repair-customer reviews ke liye owner input zaroori hai. Step 1 ka sitemap/baseline, Step 2 ka field data, aur Step 3 ke keyword metrics bhi pending hain.
 
 ## 90 din ka plan
 

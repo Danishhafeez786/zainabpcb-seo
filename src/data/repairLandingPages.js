@@ -53,6 +53,8 @@ export const repairLandingPages = {
     ],
     coursePath: "/courses/hybrid",
     courseLinkText: "Explore the hybrid inverter repair course",
+    articlePath: "/blog/hybrid-inverter-pcb-fault-signs",
+    articleLinkText: "Read the hybrid inverter PCB fault guide",
     whatsappMessage:
       "Hello, I have an enquiry about single-phase hybrid inverter PCB repair in Lahore.",
   },

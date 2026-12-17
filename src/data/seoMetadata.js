@@ -39,6 +39,11 @@ const seoMetadata = {
     description:
       "Inverter AC control and power PCB diagnosis and component-level repair in Lahore. Contact Zainab PCB to confirm your model and discuss service.",
   },
+  "/blog/hybrid-inverter-pcb-fault-signs": {
+    title: "Hybrid Inverter PCB Fault Signs | Zainab PCB Lahore",
+    description:
+      "Learn what hybrid inverter warning signs can mean, what details to note, and when to seek professional single-phase PCB diagnosis in Lahore.",
+  },
   "/gallery": {
     title: "PCB Repair Training Gallery | Zainab PCB Lahore",
     description:
