@@ -74,12 +74,27 @@ Yeh single-run lab results hain; reports mein real-user field data `No Data` tha
 
 - [ ] Keyword Planner mein search volume/competition validate karna; Search Console query data milne par map update karna.
 
+### Step 4 — Dedicated repair landing pages: **In progress; implemented locally**
+
+**Complete**
+
+- [x] Single-phase hybrid inverter PCB repair aur inverter AC PCB repair ke alag Lahore-focused pages banaye.
+- [x] Dono pages ke route, title, description, canonical generation, sitemap entries aur `/services/` se internal links add kiye.
+- [x] Har page par service-specific FAQs, call/WhatsApp CTAs, contact/service links, aur related course links add kiye.
+- [x] Repair coverage Lahore tak rakhi; hybrid inverter scope single-phase tak wazeh ki; unconfirmed prices, warranty, supported brands, ya turnaround promises nahi kiye.
+- [x] `npm run build` pass hua. Dono pages ka local 390px mobile check pass: ek H1, no horizontal overflow, 4 FAQs aur phone/WhatsApp CTAs ke valid destinations.
+
+**Pending**
+
+- [ ] Owner se implementation review/approval lena; us ke baad hi commit/push karna.
+- [ ] Deploy ke baad dono URLs, canonical/title/description, sitemap aur internal links live verify karna.
+
 ### Baqi roadmap steps
 
 - **Step 1 — In progress:** Search Console sitemap status aur available baseline pending.
 - **Step 2 — In progress:** technical checks, deployment aur mobile lab baseline verify ho gaye; real-user Core Web Vitals data pending.
 - **Step 3 — In progress:** draft map approve ho gaya; keyword metrics pending.
-- [ ] **Step 4 — Landing pages:** do confirmed repair services ke dedicated pages publish karna.
+- **Step 4 — In progress:** do dedicated repair pages locally implemented; owner review aur deployment verification pending.
 - [ ] **Step 5 — Local trust aur supporting content:** Business Profile, asli photos/reviews, service FAQs aur useful article.
 - [ ] **Step 6 — Measurement aur iteration:** indexing, organic enquiries, mobile performance aur aglay 90 din ka review.
 

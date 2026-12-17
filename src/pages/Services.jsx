@@ -198,6 +198,14 @@ const Services = () => {
                     <ArrowRight size={18} />
                   </a>
 
+                  <Link
+                    className="mt-4 inline-flex items-center gap-2 font-semibold text-slate-700 transition hover:gap-3 hover:text-blue-700"
+                    to={service.landingPath}
+                  >
+                    View service details
+                    <ArrowRight size={18} />
+                  </Link>
+
                 </div>
 
               </article>

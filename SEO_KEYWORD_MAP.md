@@ -1,6 +1,6 @@
 # ZainabPCB Keyword-to-Page Map — Draft
 
-**Status:** Draft for owner review. Search volume and competition have not been verified.
+**Status:** Owner-approved for implementation. Search volume and competition have not been verified.
 
 ## Confirmed scope and priority
 
@@ -18,8 +18,8 @@
 | `/courses/hybrid/` | Existing | Hybrid inverter repair course in Lahore and online | Hybrid solar inverter PCB repair training; online hybrid inverter repair course | Course/admission intent, not a local repair-service page. |
 | `/courses/ac-pcb/` | Existing | Inverter AC PCB repair course in Lahore and online | Inverter AC PCB repair training; online inverter AC PCB course | Course/admission intent, not a general AC repair page. |
 | `/services/` | Existing | PCB repair services in Lahore | Inverter PCB repair in Lahore; PCB fault diagnosis in Lahore | Broad local repair overview. Link to the dedicated service pages when they exist. |
-| `/hybrid-inverter-pcb-repair/` | Proposed for Step 4 | Hybrid inverter PCB repair in Lahore | Hybrid solar inverter PCB repair; solar inverter PCB repair in Lahore | Local transactional intent. Clearly state the confirmed single-phase hybrid inverter scope. |
-| `/inverter-ac-pcb-repair/` | Proposed for Step 4 | Inverter AC PCB repair in Lahore | Inverter AC control-board repair in Lahore; AC circuit-board repair | Local transactional intent. Make clear the offer is PCB repair, not full AC servicing. |
+| `/hybrid-inverter-pcb-repair/` | Implemented locally; pending review/deploy | Hybrid inverter PCB repair in Lahore | Hybrid solar inverter PCB repair; solar inverter PCB repair in Lahore | Local transactional intent. Clearly state the confirmed single-phase hybrid inverter scope. |
+| `/inverter-ac-pcb-repair/` | Implemented locally; pending review/deploy | Inverter AC PCB repair in Lahore | Inverter AC control-board repair in Lahore; AC circuit-board repair | Local transactional intent. Make clear the offer is PCB repair, not full AC servicing. |
 
 Use one primary phrase per page. Supporting phrases should appear only where they fit naturally in useful copy; don't repeat keywords unnaturally or create several pages targeting the same intent.
 
@@ -42,4 +42,4 @@ If the offered services or coverage changes, confirm the facts first and then re
 - Check search volume and competition for each phrase in Google Keyword Planner. Do not treat the supplied strategy's phrases as measured demand.
 - Review Search Console queries after the sitemap/query data is available.
 - Confirm each page can provide distinct, useful content before creating a new URL.
-- Owner approval is required before using this draft to change page copy or metadata.
+- Recheck search volume and competition before prioritizing future content changes.

@@ -12,6 +12,7 @@ const servicesPageData = {
   services: [
     {
       id: 1,
+      landingPath: "/hybrid-inverter-pcb-repair",
       title: "Hybrid Solar Inverter PCB Repair",
       shortDescription:
         "Professional diagnosis and component-level repair for single phase hybrid solar inverter PCBs.",
@@ -30,6 +31,7 @@ const servicesPageData = {
 
     {
       id: 2,
+      landingPath: "/inverter-ac-pcb-repair",
       title: "Inverter AC PCB Repair",
       shortDescription:
         "Professional repair and diagnosis of modern Inverter AC control and power PCBs.",

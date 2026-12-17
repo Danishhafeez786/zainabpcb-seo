@@ -29,6 +29,16 @@ const seoMetadata = {
     description:
       "Get hybrid inverter and inverter AC PCB diagnosis and repair in Lahore from Zainab PCB Repairing & Training.",
   },
+  "/hybrid-inverter-pcb-repair": {
+    title: "Hybrid Inverter PCB Repair in Lahore | Zainab PCB",
+    description:
+      "Single-phase hybrid inverter PCB diagnosis and component-level repair in Lahore. Contact Zainab PCB to confirm your model and discuss service.",
+  },
+  "/inverter-ac-pcb-repair": {
+    title: "Inverter AC PCB Repair in Lahore | Zainab PCB",
+    description:
+      "Inverter AC control and power PCB diagnosis and component-level repair in Lahore. Contact Zainab PCB to confirm your model and discuss service.",
+  },
   "/gallery": {
     title: "PCB Repair Training Gallery | Zainab PCB Lahore",
     description:

@@ -11,6 +11,8 @@ import Contact from "../pages/Contact";
 import Courses from "../pages/Courses";
 import HybridCourse from "../pages/courses/HybridCourse";
 import ACPcbCourse from "../pages/courses/ACPcbCourse";
+import RepairServiceLandingPage from "../pages/RepairServiceLandingPage";
+import { repairLandingPages } from "../data/repairLandingPages";
 
 const AppRoutes = () => (
   <Routes>
@@ -18,6 +20,20 @@ const AppRoutes = () => (
       <Route index element={<Home />} />
       <Route path="about" element={<About />} />
       <Route path="services" element={<Services />} />
+      <Route
+        path="hybrid-inverter-pcb-repair"
+        element={
+          <RepairServiceLandingPage
+            service={repairLandingPages.hybridInverter}
+          />
+        }
+      />
+      <Route
+        path="inverter-ac-pcb-repair"
+        element={
+          <RepairServiceLandingPage service={repairLandingPages.inverterAc} />
+        }
+      />
       <Route path="gallery" element={<Gallery />} />
       <Route path="feedback" element={<Feedback />} />
       <Route path="contact" element={<Contact />} />

@@ -28,10 +28,7 @@ const organizationSchema = {
     latitude: 31.4397748,
     longitude: 74.3569402,
   },
-  areaServed: [
-    { "@type": "City", name: "Lahore" },
-    { "@type": "AdministrativeArea", name: "Punjab" },
-  ],
+  areaServed: [{ "@type": "City", name: "Lahore" }],
   address: {
     "@type": "PostalAddress",
     streetAddress: businessInfo.streetAddress,
