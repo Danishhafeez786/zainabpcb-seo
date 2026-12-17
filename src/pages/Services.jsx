@@ -10,7 +10,7 @@ import {
   Zap,
   ShieldCheck,
 } from "lucide-react";
-import HybridSolarInverterRepairTraining from "../assets/images/courses/hybrid-course.jpeg";
+import HybridSolarInverterRepairTraining from "../assets/images/courses/hybrid-course.webp";
 import InverterRepairTraining from "../assets/images/courses/InverterACPCBRepairingTraining.jpeg";
 
 import { Link } from "react-router-dom";

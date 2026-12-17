@@ -1,5 +1,5 @@
 import Trainer from "./../assets/images/hero/trainer.png";
-import Workshop from "./../assets/images/hero/workshop.jpg";
+import Workshop from "./../assets/images/hero/workshop.webp";
 import businessInfo from "./businessInfo";
 
 const heroData = {

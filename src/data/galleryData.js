@@ -1,9 +1,9 @@
 import PCBRepairTraining from "../assets/images/gallery/PCB-Repair-Training.png";
-import StudentsPracticalSession from "../assets/images/gallery/students-practical-session.jpg";
-import HybridInverterRepair from "../assets/images/gallery/hybrid-inverter-repair.jpg";
-import RepairLaboratory from "../assets/images/gallery/repair-laboratory.jpg";
-import ProfessionalEquipment from "../assets/images/gallery/professional-equipment.jpg";
-import StudentSuccess from "../assets/images/gallery/student-success.jpg";
+import StudentsPracticalSession from "../assets/images/gallery/students-practical-session.webp";
+import HybridInverterRepair from "../assets/images/gallery/hybrid-inverter-repair.webp";
+import RepairLaboratory from "../assets/images/gallery/repair-laboratory.webp";
+import ProfessionalEquipment from "../assets/images/gallery/professional-equipment.webp";
+import StudentSuccess from "../assets/images/gallery/student-success.webp";
 
 
 

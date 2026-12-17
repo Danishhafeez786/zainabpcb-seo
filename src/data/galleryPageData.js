@@ -1,12 +1,12 @@
 import HybridSolarInverterRepairTraining from "../assets/images/courses/HybridSolarInverterRepairTraining.jpeg";
 import InverterACPCBRepairingTraining from "../assets/images/courses/InverterACPCBRepairingTraining.jpeg";
 import PCBRepairTraining from "../assets/images/gallery/PCB-Repair-Training.png";
-import StudentsPracticalSession from "../assets/images/gallery/students-practical-session.jpg";
-import HybridInverterRepair from "../assets/images/gallery/hybrid-inverter-repair.jpg";
-import RepairLaboratory from "../assets/images/gallery/repair-laboratory.jpg";
-import ProfessionalEquipment from "../assets/images/gallery/professional-equipment.jpg";
-import StudentLearningPCBRepair from "../assets/images/gallery/PCBRepairTraining.jpg";
-import StudentsDuringTraining from "../assets/images/gallery/StudentsPracticalSession.jpg";
+import StudentsPracticalSession from "../assets/images/gallery/students-practical-session.webp";
+import HybridInverterRepair from "../assets/images/gallery/hybrid-inverter-repair.webp";
+import RepairLaboratory from "../assets/images/gallery/repair-laboratory.webp";
+import ProfessionalEquipment from "../assets/images/gallery/professional-equipment.webp";
+import StudentLearningPCBRepair from "../assets/images/gallery/PCBRepairTraining.webp";
+import StudentsDuringTraining from "../assets/images/gallery/StudentsPracticalSession.webp";
 
 const galleryPageData = {
   hero: {

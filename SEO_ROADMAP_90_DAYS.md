@@ -34,15 +34,33 @@ Har task ko tabhi `[x]` karein jab woh verify ho. Har roadmap step ke baad isi c
 - [ ] Search Console se available 3-month baseline export karein; agar pehle ka data nahi hai to tracking start date record karein.
 - [ ] GA4 phone/WhatsApp/form conversion tracking status verify karein; agar GA4 use karna ho to events configure karein.
 
+### Step 2 — Technical SEO health: **In progress**
+
+**Complete**
+
+- [x] Sitemap mein listed tamam 9 live URLs `200` return karte hain; test kiya hua non-existent URL `404` return karta hai.
+- [x] HTTP ko HTTPS, `www` ko non-`www`, aur `/services` ko `/services/` par redirect hote verify kiya.
+- [x] Live `robots.txt` aur sitemap `200` return karte hain; sitemap ke 9 routes metadata ke 9 routes se match hain.
+- [x] Har generated page ka title, description, canonical aur LocalBusiness JSON-LD validate kiya. Schema.org validator par live homepage ke LocalBusiness markup mein 0 errors aur 0 warnings mile.
+- [x] 390px mobile viewport par Home, Services aur Contact check kiye: horizontal overflow nahi, har page par ek H1.
+- [x] 10 bari active images ke WebP versions banaye aur references update kiye; originals rakhe. In images ka total size 20.67 MiB se 1.74 MiB hua (taqreeban 91.6% kam).
+- [x] `npm run build` pass hua.
+
+**Pending**
+
+- [ ] PageSpeed Insights API ne quota error `429` diya; mobile score/Core Web Vitals ka baseline abhi nahi mila. Quota available hone par retest karein; image compression se score improvement assume na karein.
+- [ ] Push/deploy ke baad live pages par optimized WebP assets dobara verify karein.
+
 ### Baqi roadmap steps
 
-- [ ] **Step 2 — Technical SEO health:** crawl/status, HTTPS/redirects, sitemap/robots, mobile, performance, schema aur metadata checks.
+- **Step 1 — In progress:** Search Console sitemap status aur available baseline pending.
+- **Step 2 — In progress:** technical checks/fixes done; PageSpeed metrics aur deployment verification pending.
 - [ ] **Step 3 — Keyword research aur content map:** keywords validate karke relevant pages se map karna.
 - [ ] **Step 4 — Landing pages:** do confirmed repair services ke dedicated pages publish karna.
 - [ ] **Step 5 — Local trust aur supporting content:** Business Profile, asli photos/reviews, service FAQs aur useful article.
 - [ ] **Step 6 — Measurement aur iteration:** indexing, organic enquiries, mobile performance aur aglay 90 din ka review.
 
-**Abhi ka next action:** Step 1 ke pending tasks mein pehle Search Console sitemap status check karna. Step 2 abhi start nahi hua.
+**Abhi ka next action:** Step 2 ke code changes push/deploy karke live WebP assets verify karna. Step 1 ka Search Console sitemap task abhi bhi pending hai.
 
 ## 90 din ka plan
 

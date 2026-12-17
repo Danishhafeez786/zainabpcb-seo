@@ -9,7 +9,7 @@ import {
   Headphones,
   ArrowRight,
 } from "lucide-react";
-import AboutInstituteImage from "../assets/images/gallery/students-practical-session.jpg";
+import AboutInstituteImage from "../assets/images/gallery/students-practical-session.webp";
 
 import { Link } from "react-router-dom";
 import aboutPageData from "../data/aboutPageData";

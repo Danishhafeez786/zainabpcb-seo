@@ -1,6 +1,6 @@
 import { CheckCircle2, Phone, ArrowRight } from "lucide-react";
 import repairServicesData from "../../data/repairServicesData";
-import RepairLabImage from "../../assets/images/services/repair-lab.png";
+import RepairLabImage from "../../assets/images/services/repair-lab.webp";
 import Container from "../common/Container";
 
 const RepairServices = () => {
