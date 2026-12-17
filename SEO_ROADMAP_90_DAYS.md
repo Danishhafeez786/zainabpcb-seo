@@ -4,7 +4,7 @@ Yeh roadmap audit mein mili hui gaps ko priority ke saath complete karne ke liye
 
 ## Pehla faisla: business ki services confirm karein
 
-Website par is waqt yeh repair services nazar aati hain:
+Website aur owner confirmation ke mutabiq is waqt yeh offers hain:
 
 - Hybrid solar inverter PCB repair
 - Inverter AC PCB repair
@@ -12,14 +12,37 @@ Website par is waqt yeh repair services nazar aati hain:
 
 Owner confirmation: fridge-kit PCB repair abhi offer nahi hoti, is liye website se is ka claim remove kiya gaya hai. Repairs Lahore mein hoti hain; courses Lahore mein in-person aur Pakistan/overseas students ke liye online bhi available hain.
 
-### Current progress — Step 1
+## SEO Progress Checklist
 
-- **Confirmed:** hybrid inverter PCB repair aur inverter AC PCB repair; repairs Lahore mein.
-- **Confirmed:** courses in-person Lahore mein aur online Pakistan/overseas students ke liye.
-- **Confirmed:** business name, address, aur phone number jo code mein maujood hain.
-- **Google Search Console:** property verified hai; sitemap submission status abhi unknown. Is step ko complete mark karne se pehle `https://zainabpcb.com/sitemap.xml` ka status Search Console mein check karke, zaroorat ho to submit karna baqi hai.
-- **Primary enquiries:** repair calls/WhatsApp aur course enquiries alag track karne hain; analytics tracking status abhi verify nahi hua.
-- **Google Maps:** owner ne existing coordinates link rehne dene ko kaha; naya place URL set nahi kiya gaya.
+Har task ko tabhi `[x]` karein jab woh verify ho. Har roadmap step ke baad isi checklist ko update karte jayenge.
+
+### Step 1 — Business aur measurement ki bunyaad: **In progress**
+
+**Complete**
+
+- [x] Owner ne current offers confirm kiye: hybrid inverter PCB repair aur inverter AC PCB repair.
+- [x] Repair coverage Lahore confirm; training Lahore mein in-person aur Pakistan/overseas students ke liye online confirm.
+- [x] Business name, address, aur phone number current code se owner ne verify kiye.
+- [x] Google Search Console property verified hai aur owner ke paas access hai.
+- [x] Fridge-kit repair offer nahi hoti; website ke public claims/metadata se remove ki, production build pass kiya, aur code GitHub `main` par verify kiya.
+- [x] Primary enquiry types identify kiye: repair calls/WhatsApp aur course enquiries.
+- [x] Owner ne existing coordinates-based Google Maps link rehne dene ko kaha; replacement nahi kiya.
+
+**Pending**
+
+- [ ] Search Console mein `https://zainabpcb.com/sitemap.xml` ka status check karein; agar submit nahi ya error ho to submit/fix karke Success verify karein. Owner ne is kaam ko baad ke liye rakha hai.
+- [ ] Search Console se available 3-month baseline export karein; agar pehle ka data nahi hai to tracking start date record karein.
+- [ ] GA4 phone/WhatsApp/form conversion tracking status verify karein; agar GA4 use karna ho to events configure karein.
+
+### Baqi roadmap steps
+
+- [ ] **Step 2 — Technical SEO health:** crawl/status, HTTPS/redirects, sitemap/robots, mobile, performance, schema aur metadata checks.
+- [ ] **Step 3 — Keyword research aur content map:** keywords validate karke relevant pages se map karna.
+- [ ] **Step 4 — Landing pages:** do confirmed repair services ke dedicated pages publish karna.
+- [ ] **Step 5 — Local trust aur supporting content:** Business Profile, asli photos/reviews, service FAQs aur useful article.
+- [ ] **Step 6 — Measurement aur iteration:** indexing, organic enquiries, mobile performance aur aglay 90 din ka review.
+
+**Abhi ka next action:** Step 1 ke pending tasks mein pehle Search Console sitemap status check karna. Step 2 abhi start nahi hua.
 
 ## 90 din ka plan
 
