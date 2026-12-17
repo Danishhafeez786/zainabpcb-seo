@@ -34,7 +34,7 @@ Har task ko tabhi `[x]` karein jab woh verify ho. Har roadmap step ke baad isi c
 - [ ] Search Console se available 3-month baseline export karein; agar pehle ka data nahi hai to tracking start date record karein.
 - [ ] GA4 phone/WhatsApp/form conversion tracking status verify karein; agar GA4 use karna ho to events configure karein.
 
-### Step 2 — Technical SEO health: **In progress**
+### Step 2 — Technical SEO health: **In progress; deployment verified**
 
 **Complete**
 
@@ -49,18 +49,30 @@ Har task ko tabhi `[x]` karein jab woh verify ho. Har roadmap step ke baad isi c
 **Pending**
 
 - [ ] PageSpeed Insights API ne quota error `429` diya; mobile score/Core Web Vitals ka baseline abhi nahi mila. Quota available hone par retest karein; image compression se score improvement assume na karein.
-- [ ] Push/deploy ke baad live pages par optimized WebP assets dobara verify karein.
+- [x] Commit `55fe97c` `main` par push/deploy hone ke baad live Home, About, Services, aur Gallery pages `200` return karte aur tamam 10 WebP assets `image/webp` ke saath `200` serve hote verify kiye.
+
+### Step 3 — Keyword research aur content map: **In progress**
+
+**Complete**
+
+- [x] Confirmed offers aur equal repair/course priority ke mutabiq draft keyword-to-page map banaya in [SEO_KEYWORD_MAP.md](./SEO_KEYWORD_MAP.md).
+- [x] Unoffered services aur Pakistan-wide repair claims ko draft se exclude kiya.
+
+**Pending**
+
+- [ ] Owner se draft keyword map approve karwana.
+- [ ] Keyword Planner mein search volume/competition validate karna; Search Console query data milne par map update karna.
 
 ### Baqi roadmap steps
 
 - **Step 1 — In progress:** Search Console sitemap status aur available baseline pending.
-- **Step 2 — In progress:** technical checks/fixes done; PageSpeed metrics aur deployment verification pending.
-- [ ] **Step 3 — Keyword research aur content map:** keywords validate karke relevant pages se map karna.
+- **Step 2 — In progress:** technical checks/fixes aur deployment verify ho gaye; PageSpeed metrics pending.
+- **Step 3 — In progress:** draft map tayar; owner approval aur keyword metrics pending.
 - [ ] **Step 4 — Landing pages:** do confirmed repair services ke dedicated pages publish karna.
 - [ ] **Step 5 — Local trust aur supporting content:** Business Profile, asli photos/reviews, service FAQs aur useful article.
 - [ ] **Step 6 — Measurement aur iteration:** indexing, organic enquiries, mobile performance aur aglay 90 din ka review.
 
-**Abhi ka next action:** Step 2 ke code changes push/deploy karke live WebP assets verify karna. Step 1 ka Search Console sitemap task abhi bhi pending hai.
+**Abhi ka next action:** Owner keyword map review kare; phir volume/competition data validate karna. Step 1 ka sitemap status aur Step 2 ka PageSpeed score bhi pending hain.
 
 ## 90 din ka plan
 
