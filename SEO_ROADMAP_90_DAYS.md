@@ -34,7 +34,7 @@ Har task ko tabhi `[x]` karein jab woh verify ho. Har roadmap step ke baad isi c
 - [ ] Search Console se available 3-month baseline export karein; agar pehle ka data nahi hai to tracking start date record karein.
 - [ ] GA4 phone/WhatsApp/form conversion tracking status verify karein; agar GA4 use karna ho to events configure karein.
 
-### Step 2 — Technical SEO health: **In progress; deployment verified**
+### Step 2 — Technical SEO health: **In progress; mobile lab baseline recorded**
 
 **Complete**
 
@@ -45,10 +45,21 @@ Har task ko tabhi `[x]` karein jab woh verify ho. Har roadmap step ke baad isi c
 - [x] 390px mobile viewport par Home, Services aur Contact check kiye: horizontal overflow nahi, har page par ek H1.
 - [x] 10 bari active images ke WebP versions banaye aur references update kiye; originals rakhe. In images ka total size 20.67 MiB se 1.74 MiB hua (taqreeban 91.6% kam).
 - [x] `npm run build` pass hua.
+- [x] 17 Dec 2026 ko PageSpeed Insights se mobile Lighthouse baseline record kiya. Har URL par ek run hua; Lighthouse 13.8, emulated Moto G Power aur slow 4G.
+
+| Page | Performance | FCP | LCP | TBT | CLS | Speed Index |
+|---|---:|---:|---:|---:|---:|---:|
+| `/` | 100 | 0.9 s | 0.9 s | 10 ms | 0 | 1.0 s |
+| `/services/` | 100 | 0.9 s | 0.9 s | 0 ms | 0 | 0.9 s |
+| `/contact/` | 100 | 0.9 s | 0.9 s | 0 ms | 0 | 0.9 s |
+| `/courses/hybrid/` | 100 | 0.9 s | 0.9 s | 0 ms | 0 | 0.9 s |
+| `/courses/ac-pcb/` | 100 | 0.9 s | 0.9 s | 0 ms | 0 | 0.9 s |
+
+Yeh single-run lab results hain; reports mein real-user field data `No Data` tha. PSI ne image delivery, caching, render-blocking requests aur unused JavaScript ke possible improvements bhi dikhaye. Estimated savings ko guaranteed improvement na samjhein.
 
 **Pending**
 
-- [ ] PageSpeed Insights API ne quota error `429` diya; mobile score/Core Web Vitals ka baseline abhi nahi mila. Quota available hone par retest karein; image compression se score improvement assume na karein.
+- [ ] CrUX field data available nahi tha, is liye real-user Core Web Vitals aur INP confirm nahi hue. Traffic data available hone par dobara check karein; lab metrics ko field pass na samjhein.
 - [x] Commit `55fe97c` `main` par push/deploy hone ke baad live Home, About, Services, aur Gallery pages `200` return karte aur tamam 10 WebP assets `image/webp` ke saath `200` serve hote verify kiye.
 
 ### Step 3 — Keyword research aur content map: **In progress**
@@ -57,22 +68,22 @@ Har task ko tabhi `[x]` karein jab woh verify ho. Har roadmap step ke baad isi c
 
 - [x] Confirmed offers aur equal repair/course priority ke mutabiq draft keyword-to-page map banaya in [SEO_KEYWORD_MAP.md](./SEO_KEYWORD_MAP.md).
 - [x] Unoffered services aur Pakistan-wide repair claims ko draft se exclude kiya.
+- [x] Owner ne draft keyword map approve kiya.
 
 **Pending**
 
-- [ ] Owner se draft keyword map approve karwana.
 - [ ] Keyword Planner mein search volume/competition validate karna; Search Console query data milne par map update karna.
 
 ### Baqi roadmap steps
 
 - **Step 1 — In progress:** Search Console sitemap status aur available baseline pending.
-- **Step 2 — In progress:** technical checks/fixes aur deployment verify ho gaye; PageSpeed metrics pending.
-- **Step 3 — In progress:** draft map tayar; owner approval aur keyword metrics pending.
+- **Step 2 — In progress:** technical checks, deployment aur mobile lab baseline verify ho gaye; real-user Core Web Vitals data pending.
+- **Step 3 — In progress:** draft map approve ho gaya; keyword metrics pending.
 - [ ] **Step 4 — Landing pages:** do confirmed repair services ke dedicated pages publish karna.
 - [ ] **Step 5 — Local trust aur supporting content:** Business Profile, asli photos/reviews, service FAQs aur useful article.
 - [ ] **Step 6 — Measurement aur iteration:** indexing, organic enquiries, mobile performance aur aglay 90 din ka review.
 
-**Abhi ka next action:** Owner keyword map review kare; phir volume/competition data validate karna. Step 1 ka sitemap status aur Step 2 ka PageSpeed score bhi pending hain.
+**Abhi ka next action:** Keyword Planner se volume/competition validate karna. Step 1 ka sitemap/baseline aur Step 2 ka real-user field data bhi pending hain.
 
 ## 90 din ka plan
 
