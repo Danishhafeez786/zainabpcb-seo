@@ -59,4 +59,8 @@ Presence of a phrase in page copy is not evidence of ranking or search demand.
 
 Main repository evidence: `src/data/seoMetadata.js`, `scripts/generate-seo-pages.js`, `src/components/SeoHead.jsx`, `src/router/AppRouter.jsx`, `src/pages/Services.jsx`, `src/data/servicesPageData.js`, `src/data/businessInfo.js`, `src/data/faqData.js`, `public/sitemap.xml`, and `public/robots.txt`.
 
-The worktree had uncommitted modifications in several SEO-related source files during this review. This report describes the source as found locally; it does not establish whether those changes have been deployed.
+The worktree had uncommitted modifications in several SEO-related source files during the initial review. This report describes the local source; it does not establish whether those changes have been deployed.
+
+## Owner confirmation update — 17 December 2026
+
+The business owner confirmed that hybrid inverter PCB repair and inverter AC PCB repair are the current repair services; fridge-kit PCB repair is **not** currently offered. Repairs are in Lahore. Courses are available in person in Lahore and online to students in Pakistan and overseas. Public website copy that claimed fridge-kit repair has now been removed from the source; confirm the updated version is deployed.

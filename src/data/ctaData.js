@@ -6,7 +6,7 @@ const ctaData = {
   title: "Ready to Become a Professional PCB Repair Technician?",
 
   description:
-    "Train with Jawad in hybrid inverter, inverter AC PCB, and fridge kit repair using practical sessions and professional diagnostic equipment.",
+    "Train with Jawad in hybrid inverter and inverter AC PCB repair using practical sessions and professional diagnostic equipment.",
 
   phone: businessInfo.phone,
 
@@ -19,7 +19,6 @@ const ctaData = {
     "Live Customer PCB Repair",
     "Certificate Included",
     "Lifetime Technical Support",
-    "Fridge Kit PCB Repair",
   ],
 };
 

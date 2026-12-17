@@ -75,7 +75,6 @@ const heroData = {
   highlights: [
     "Hybrid Single Phase Inverter Repair",
     "Inverter AC PCB Repair",
-    "Fridge Kit PCB Repair",
     "Oscilloscope Training",
     "Real Customer Fault Diagnosis",
     "Professional Repair Lab",

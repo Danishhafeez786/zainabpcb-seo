@@ -10,6 +10,17 @@ Website par is waqt yeh repair services nazar aati hain:
 - Inverter AC PCB repair
 - PCB repair training, Lahore aur online
 
+Owner confirmation: fridge-kit PCB repair abhi offer nahi hoti, is liye website se is ka claim remove kiya gaya hai. Repairs Lahore mein hoti hain; courses Lahore mein in-person aur Pakistan/overseas students ke liye online bhi available hain.
+
+### Current progress — Step 1
+
+- **Confirmed:** hybrid inverter PCB repair aur inverter AC PCB repair; repairs Lahore mein.
+- **Confirmed:** courses in-person Lahore mein aur online Pakistan/overseas students ke liye.
+- **Confirmed:** business name, address, aur phone number jo code mein maujood hain.
+- **Google Search Console:** property verified hai; sitemap submission status abhi unknown. Is step ko complete mark karne se pehle `https://zainabpcb.com/sitemap.xml` ka status Search Console mein check karke, zaroorat ho to submit karna baqi hai.
+- **Primary enquiries:** repair calls/WhatsApp aur course enquiries alag track karne hain; analytics tracking status abhi verify nahi hua.
+- **Google Maps:** owner ne existing coordinates link rehne dene ko kaha; naya place URL set nahi kiya gaya.
+
 ## 90 din ka plan
 
 | Muddat | Focus | Is phase ke end par kya complete hona chahiye |
@@ -17,7 +28,7 @@ Website par is waqt yeh repair services nazar aati hain:
 | Din 1–7 | Business aur measurement ki bunyaad | Services, service area, primary conversions, Google Search Console aur baseline confirm |
 | Din 8–14 | Technical SEO audit/fixes | Sitemap, crawl/index status, HTTPS, mobile, 404/redirect aur schema checks documented |
 | Din 15–30 | Keyword map aur page plan | Relevant keywords existing ya approved pages ke saath mapped; page briefs approved |
-| Din 31–60 | High-priority pages aur local SEO | Teen confirmed repair offerings ke dedicated landing pages; metadata, content aur internal links complete |
+| Din 31–60 | High-priority pages aur local SEO | Do confirmed repair offerings ke dedicated landing pages; metadata, content aur internal links complete |
 | Din 61–75 | Helpful content aur trust | FAQs, real photos/testimonials, pehla support article aur profile improvements |
 | Din 76–90 | Measurement aur iteration | Indexing/technical checks repeat; performance baseline se compare; aglay 90 din ki priorities tay |
 
@@ -92,11 +103,10 @@ Website par is waqt yeh repair services nazar aati hain:
 
 ### Priority
 
-Pehle woh teen repair offerings jinka website par pehle se zikr hai:
+Pehle woh do repair offerings jo business owner ne confirm ki hain:
 
 1. Hybrid Solar Inverter PCB Repair — misaali path: `/hybrid-inverter-pcb-repair/`
 2. Inverter AC PCB Repair — misaali path: `/inverter-ac-pcb-repair/`
-3. Fridge Kit PCB Repair — misaali path: `/fridge-kit-pcb-repair/`
 
 Paths examples hain; existing URLs aur deployment behavior check karke final karein.
 
@@ -119,7 +129,7 @@ UPS, solar installation, batteries, ya net metering landing pages sirf owner con
 
 ### Completion check
 
-- Teen pages live hon aur mobile par sahi render hon.
+- Dono pages live hon aur mobile par sahi render hon.
 - Har page ka unique metadata, H1, canonical, CTA aur useful original copy ho.
 - Navigation/internal links, static HTML generation, aur sitemap updated hon.
 - Build pass ho aur deployed URLs manually verify hon.

@@ -15,12 +15,11 @@ const repairServicesData = {
   title: "Advanced PCB Repair with Modern Diagnostic Equipment",
 
   description:
-    "We repair Hybrid Single Phase Inverter, Inverter AC, and fridge kit PCBs in Lahore using diagnostic equipment and component-level troubleshooting.",
+    "We repair Hybrid Single Phase Inverter and Inverter AC PCBs in Lahore using diagnostic equipment and component-level troubleshooting.",
 
   services: [
     "Hybrid Single Phase Inverter PCB Repair",
     "Inverter AC PCB Repair",
-    "Fridge Kit PCB Repair",
     "Component Level PCB Repair",
     "Waveform Analysis",
     "Fault Diagnosis",

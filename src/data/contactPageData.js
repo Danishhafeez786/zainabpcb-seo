@@ -5,7 +5,7 @@ const contactPageData = {
     badge: "Get In Touch",
     title: "Start Your Journey With Zainab PCB Repairing & Training",
     description:
-      "Have a question about our inverter repair training, PCB repair, or fridge kit repair services? Contact us for course and appointment details.",
+      "Have a question about our inverter repair training or PCB repair services? Contact us for course and appointment details.",
   },
 
   contactInfo: [

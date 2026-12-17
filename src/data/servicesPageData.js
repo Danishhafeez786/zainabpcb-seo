@@ -1,13 +1,12 @@
 import HybridSolarInverterRepairTraining from "../assets/images/courses/HybridSolarInverterRepairTraining.jpeg";
 import InverterRepairTraining from "../assets/images/courses/InverterACPCBRepairingTraining.jpeg";
-import RepairLabImage from "../assets/images/services/repair-lab.png";
 
 const servicesPageData = {
   hero: {
     badge: "Professional PCB Repair Services",
     title: "Advanced Inverter PCB Repair Services in Lahore",
     description:
-      "Zainab PCB Repairing & Training offers Hybrid Single Phase Inverter PCB, Inverter AC PCB, and fridge kit PCB repair in Lahore using diagnostic equipment and component-level repair techniques.",
+      "Zainab PCB Repairing & Training offers Hybrid Single Phase Inverter PCB and Inverter AC PCB repair in Lahore using diagnostic equipment and component-level repair techniques.",
   },
 
   services: [
@@ -44,24 +43,6 @@ const servicesPageData = {
         "Component-level repair",
         "SMD component replacement",
         "Professional testing",
-      ],
-    },
-
-    {
-      id: 3,
-      title: "Fridge Kit PCB Repair",
-      shortDescription:
-        "Diagnosis and component-level repair for fridge kit PCBs.",
-      description:
-        "We inspect fridge kit PCBs, diagnose electronic faults, and carry out component-level repairs followed by functional testing.",
-      image: RepairLabImage,
-      imageAlt: "Zainab PCB repair laboratory",
-      features: [
-        "PCB fault diagnosis",
-        "Component-level troubleshooting",
-        "Electronic circuit testing",
-        "Component replacement",
-        "Post-repair functional testing",
       ],
     },
   ],

@@ -25,9 +25,9 @@ const seoMetadata = {
       "Learn inverter AC PCB repair online or in person in Lahore. Two-month training covers practical fault diagnosis, component repair, and testing.",
   },
   "/services": {
-    title: "Inverter, AC & Fridge Kit PCB Repair in Lahore | Zainab PCB",
+    title: "Hybrid Inverter & AC PCB Repair in Lahore | Zainab PCB",
     description:
-      "Get hybrid inverter, inverter AC, and fridge kit PCB diagnosis and repair in Lahore from Zainab PCB Repairing & Training.",
+      "Get hybrid inverter and inverter AC PCB diagnosis and repair in Lahore from Zainab PCB Repairing & Training.",
   },
   "/gallery": {
     title: "PCB Repair Training Gallery | Zainab PCB Lahore",
