@@ -23,24 +23,24 @@ Har task ko tabhi `[x]` karein jab woh verify ho. Har roadmap step ke baad isi c
 - [x] Owner ne current offers confirm kiye: hybrid inverter PCB repair aur inverter AC PCB repair.
 - [x] Repair coverage Lahore confirm; training Lahore mein in-person aur Pakistan/overseas students ke liye online confirm.
 - [x] Business name, address, aur phone number current code se owner ne verify kiye.
-- [x] Google Search Console property verified hai aur owner ke paas access hai.
 - [x] Fridge-kit repair offer nahi hoti; website ke public claims/metadata se remove ki, production build pass kiya, aur code GitHub `main` par verify kiya.
 - [x] Primary enquiry types identify kiye: repair calls/WhatsApp aur course enquiries.
 - [x] Owner ne existing coordinates-based Google Maps link rehne dene ko kaha; replacement nahi kiya.
 
 **Pending**
 
-- [ ] Search Console mein `https://zainabpcb.com/sitemap.xml` ka status check karein; agar submit nahi ya error ho to submit/fix karke Success verify karein. Owner ne is kaam ko baad ke liye rakha hai.
+- [ ] Search Console property pehle verified thi, lekin 17 Dec 2026 ko owner ke checked account mein `zainabpcb.com` nazar nahi aayi; sahi Google account/access confirm karein.
+- [ ] Search Console mein `https://zainabpcb.com/sitemap.xml` ka status check karein; agar submit nahi ya error ho to submit/fix karke Success verify karein.
 - [ ] Search Console se available 3-month baseline export karein; agar pehle ka data nahi hai to tracking start date record karein.
-- [ ] GA4 phone/WhatsApp/form conversion tracking status verify karein; agar GA4 use karna ho to events configure karein.
+- [ ] Owner ne GA4 ke bajaye manual monthly lead counts choose kiye; 17 Dec 2026 se repair/course calls, WhatsApp aur forms ki ginti shuru karein.
 
 ### Step 2 — Technical SEO health: **In progress; mobile lab baseline recorded**
 
 **Complete**
 
-- [x] Sitemap mein listed tamam 9 live URLs `200` return karte hain; test kiya hua non-existent URL `404` return karta hai.
+- [x] Sitemap mein listed tamam 12 live URLs `200` return karte hain; test kiya hua non-existent URL `404` return karta hai.
 - [x] HTTP ko HTTPS, `www` ko non-`www`, aur `/services` ko `/services/` par redirect hote verify kiya.
-- [x] Live `robots.txt` aur sitemap `200` return karte hain; sitemap ke 9 routes metadata ke 9 routes se match hain.
+- [x] Live `robots.txt` aur sitemap `200` return karte hain; current sitemap mein 12 URLs hain aur `robots.txt` crawling allow karta hai.
 - [x] Har generated page ka title, description, canonical aur LocalBusiness JSON-LD validate kiya. Schema.org validator par live homepage ke LocalBusiness markup mein 0 errors aur 0 warnings mile.
 - [x] 390px mobile viewport par Home, Services aur Contact check kiye: horizontal overflow nahi, har page par ek H1.
 - [x] 10 bari active images ke WebP versions banaye aur references update kiye; originals rakhe. In images ka total size 20.67 MiB se 1.74 MiB hua (taqreeban 91.6% kam).
@@ -54,8 +54,11 @@ Har task ko tabhi `[x]` karein jab woh verify ho. Har roadmap step ke baad isi c
 | `/contact/` | 100 | 0.9 s | 0.9 s | 0 ms | 0 | 0.9 s |
 | `/courses/hybrid/` | 100 | 0.9 s | 0.9 s | 0 ms | 0 | 0.9 s |
 | `/courses/ac-pcb/` | 100 | 0.9 s | 0.9 s | 0 ms | 0 | 0.9 s |
+| `/hybrid-inverter-pcb-repair/` | 100 | 0.9 s | 0.9 s | 0 ms | 0 | 0.9 s |
+| `/inverter-ac-pcb-repair/` | 100 | 0.9 s | 0.9 s | 0 ms | 0 | 0.9 s |
+| `/blog/hybrid-inverter-pcb-fault-signs/` | 100 | 0.9 s | 0.9 s | 0 ms | 0 | 0.9 s |
 
-Yeh single-run lab results hain; reports mein real-user field data `No Data` tha. PSI ne image delivery, caching, render-blocking requests aur unused JavaScript ke possible improvements bhi dikhaye. Estimated savings ko guaranteed improvement na samjhein.
+Yeh single-run lab results hain; reports mein real-user field data `No Data` tha. Pehle 5 pages ka baseline 17 Dec 2026 ko aur naye 3 pages ka mobile test bhi 17 Dec 2026 ko hua. PSI ne image delivery, caching, render-blocking requests aur unused JavaScript ke possible improvements bhi dikhaye. Estimated savings ko guaranteed improvement na samjhein.
 
 **Pending**
 
@@ -72,7 +75,7 @@ Yeh single-run lab results hain; reports mein real-user field data `No Data` tha
 
 **Pending**
 
-- [ ] Keyword Planner mein search volume/competition validate karna; Search Console query data milne par map update karna.
+- [ ] Owner ke paas Google Ads/Keyword Planner access nahi aur Search Console property current account mein nazar nahi aayi; search volume/competition abhi validate nahi ho sakti. Access ya reliable query data milne par map update karein; volume numbers andazay se na likhein.
 
 ### Step 4 — Dedicated repair landing pages: **Complete; live verified**
 
@@ -87,14 +90,14 @@ Yeh single-run lab results hain; reports mein real-user field data `No Data` tha
 
 ### Baqi roadmap steps
 
-- **Step 1 — In progress:** Search Console sitemap status aur available baseline pending.
+- **Step 1 — In progress:** Search Console access, sitemap status aur baseline pending; owner manual lead counting choose kar chuka hai.
 - **Step 2 — In progress:** technical checks, deployment aur mobile lab baseline verify ho gaye; real-user Core Web Vitals data pending.
-- **Step 3 — In progress:** draft map approve ho gaya; keyword metrics pending.
+- **Step 3 — In progress:** draft map approve ho gaya; Keyword Planner access/query metrics pending.
 - **Step 4 — Complete:** do repair landing pages live, sitemap mein listed, aur title/canonical ke saath verify kiye.
-- **Step 5 — In progress:** safety-led article draft aur website profile link update ho gaye; Google Business Profile cleanup aur owner-provided proof pending.
-- [ ] **Step 6 — Measurement aur iteration:** indexing, organic enquiries, mobile performance aur aglay 90 din ka review.
+- **Step 5 — In progress:** safety-led article aur website profile link live verify; Google Business Profile cleanup aur owner-provided proof pending.
+- **Step 6 — In progress:** public URL/performance checks complete; Search Console data aur manual lead counts pending.
 
-### Step 5 — Local trust aur supporting content: **In progress; article drafted locally**
+### Step 5 — Local trust aur supporting content: **In progress; article live verified**
 
 **Complete**
 
@@ -106,12 +109,38 @@ Yeh single-run lab results hain; reports mein real-user field data `No Data` tha
 **Pending**
 
 - [ ] Owner/technician article content review aur approval kare.
-- [ ] Profile share URL Google Search par redirect hua aur query mein “Inverter UPS” aur “Fridge Kit” terms the; listing details independently inspect nahi ho sakin. Owner ne confirm kiya ke UPS aur fridge-kit repair offer nahi hoti; profile ka name verified business name se match karein aur yeh unsupported services remove karein. Profile ko owner account se manually update karna hoga.
-- [ ] Owner Google Business Profile par business name, address, phone, hours, categories, service list, website link, aur map pin verify/correct kare.
-- [ ] Asli repair/workshop photos aur permission ke saath genuine repair-customer reviews dein. Existing student feedback ko repair testimonial ke taur par use na karein.
-- [ ] Approval/deploy ke baad article, footer profile link, aur sitemap ko live verify karein.
+- [x] Owner ne confirm kiya ke UPS repair listing mein thi aur remove kar di; Fridge Kit repair listing mein nahi thi.
+- [x] Owner ne Google Business Profile ka business name, address, phone, hours, offered services, website link, aur map pin sahi hone ki tasdeeq ki.
+- [ ] Listing ki category `Electronics repair shop` hai; owner ko abhi is category ke sahi hone ka yaqeen nahi, is liye change se pehle suitability confirm karein.
+- [ ] Public listing par UPS removal aur owner-confirmed details dobara verify karein; Google profile share URL ne pehle Google Search par redirect kiya tha, is liye public verification abhi mumkin nahi hui.
+- [x] Owner ke mutabiq asli repair/workshop photos aur ijazat ke saath genuine repair-customer review maujood hain.
+- [ ] Photos upload aur review ka exact text/permission receive karke publish karne se pehle verify karein. Existing student feedback ko repair testimonial ke taur par use na karein.
+- [x] Production par article `200`, title/canonical, sitemap entry, aur footer ka Google Business Profile URL verify kiya.
 
-**Abhi ka next action:** Step 5 article/profile-link changes review karna; GBP account, real photos aur repair-customer reviews ke liye owner input zaroori hai. Step 1 ka sitemap/baseline, Step 2 ka field data, aur Step 3 ke keyword metrics bhi pending hain.
+**Abhi ka next action:** Google par UPS removal public taur par dobara verify karna; asli repair/workshop photos aur permitted repair-customer reviews ke liye owner input lena. Measurement ke liye Search Console/GA4 ke aggregate exports share karein; Step 1 ka sitemap status, Step 2 ka field data, aur Step 3 ke keyword metrics abhi pending hain.
+
+### Step 6 — Measurement aur iteration: **In progress**
+
+**Complete**
+
+- [x] `main` par Step 5 deployment verify ki; article live hai aur sitemap mein listed hai.
+- [x] Live sitemap ke tamam 12 URLs `200` return karte hain; `robots.txt` sitemap declare karta hai aur crawling allow karta hai.
+- [x] Dono repair pages aur article ke live title, description, aur canonical verify kiye.
+- [x] 17 Dec 2026 ko mobile PSI par naye 3 pages ka Performance score `100`, FCP/LCP `0.9 s`, TBT `0 ms`, CLS `0`, Speed Index `0.9 s` record kiya.
+- [x] PSI par in 3 pages ka CrUX field data `No Data` tha; lab score ko real-user Core Web Vitals pass nahi samjha.
+
+**Pending**
+
+- [ ] Search Console mein sitemap submission/status, indexed pages, aur indexing issues owner account se verify karein.
+- [ ] Search Console se pichlay 90 din ke page/query clicks, impressions, CTR aur average position ka aggregate export dein; property current checked account mein nazar nahi aayi.
+- [ ] GA4/GTM implementation nahi mili; owner ne manual counts choose kiye hain. 17 Dec 2026 se aggregate lead counts record karein, bina customer details ke.
+- [ ] Data milne par indexing, queries, CTR aur enquiry conversion ke mutabiq aglay 90 din ki priorities tay karein.
+
+| Period | Repair calls | Repair WhatsApp | Repair forms | Course calls | Course WhatsApp | Course forms |
+|---|---:|---:|---:|---:|---:|---:|
+| 17–31 Dec 2026 |  |  |  |  |  |  |
+
+**Abhi ka next action:** Sahi Google account se Search Console access dhoondhein; photos aur permitted review content bhejein; technician article review kare; manual lead counts shuru karein. Passwords ya customer-identifying information share na karein.
 
 ## 90 din ka plan
 
