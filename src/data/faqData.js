@@ -60,6 +60,12 @@ const faqData = [
     question: "Where is Zainab PCB Repairing & Training located?",
     answer: `Zainab PCB Repairing & Training is located in ${businessInfo.locationSummary}, Pakistan. Please contact us before visiting to confirm availability.`,
   },
+  {
+    id: 11,
+    question: "Are PCB repair courses available online?",
+    answer:
+      "Yes. Hybrid inverter and inverter AC PCB repair training is available online as well as in person in Lahore. Contact us to discuss the course format and enrollment.",
+  },
 ];
 
 export default faqData;

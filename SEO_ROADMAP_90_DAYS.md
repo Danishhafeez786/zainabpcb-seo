@@ -1,0 +1,179 @@
+# ZainabPCB SEO Roadmap — 90 Din
+
+Yeh roadmap audit mein mili hui gaps ko priority ke saath complete karne ke liye hai. Is ka maqsad sirf pages ya keywords ki tadaad barhana nahi, balkeh relevant Lahore customers se genuine calls aur WhatsApp enquiries hasil karna hai.
+
+## Pehla faisla: business ki services confirm karein
+
+Website par is waqt yeh repair services nazar aati hain:
+
+- Hybrid solar inverter PCB repair
+- Inverter AC PCB repair
+- PCB repair training, Lahore aur online
+
+## 90 din ka plan
+
+| Muddat | Focus | Is phase ke end par kya complete hona chahiye |
+|---|---|---|
+| Din 1–7 | Business aur measurement ki bunyaad | Services, service area, primary conversions, Google Search Console aur baseline confirm |
+| Din 8–14 | Technical SEO audit/fixes | Sitemap, crawl/index status, HTTPS, mobile, 404/redirect aur schema checks documented |
+| Din 15–30 | Keyword map aur page plan | Relevant keywords existing ya approved pages ke saath mapped; page briefs approved |
+| Din 31–60 | High-priority pages aur local SEO | Teen confirmed repair offerings ke dedicated landing pages; metadata, content aur internal links complete |
+| Din 61–75 | Helpful content aur trust | FAQs, real photos/testimonials, pehla support article aur profile improvements |
+| Din 76–90 | Measurement aur iteration | Indexing/technical checks repeat; performance baseline se compare; aglay 90 din ki priorities tay |
+
+---
+
+## Din 1–7: Pehle business aur measurement clear karein
+
+### Kaam
+
+1. Owner se likhit taur par confirm karein:
+   - Kaun si services abhi offer hoti hain?
+   - Kya repairs sirf Lahore mein hoti hain ya Pakistan bhar se courier bhi accept hota hai?
+   - Training in-person, online, ya dono formats mein available hai?
+   - Business ka exact naam, address, phone, timing, aur WhatsApp number kya hain?
+2. Website ke do distinct customer goals define karein:
+   - Repair customer: call, WhatsApp, ya repair enquiry.
+   - Student: course/admission enquiry.
+3. Google Search Console property verify karein; sitemap submit karein.
+4. Agar GA4 istemal karna hai, to phone-click, WhatsApp-click, aur enquiry submissions ke events configure karein.
+5. Agar pehle se Search Console data hai, to pichlay 3 mahine ke clicks, impressions, CTR, average position, queries, aur indexed pages ka baseline export karein. Naya setup ho to start date note karein; pehle se data na hone par performance ka daawa na karein.
+
+### Completion check
+
+- Confirmed-services list aur service area owner-approved ho.
+- Search Console verified ho aur sitemap submit kiya gaya ho.
+- Repair aur training enquiries ko alag identify kiya ja sakay.
+- Existing SEO-related local code changes deploy hue hain ya nahi, release se pehle confirm ho.
+
+## Din 8–14: Technical SEO health
+
+### Kaam
+
+1. Har live URL ka status check karein: sahi page 200 return kare, missing URL 404 de.
+2. Verify karein ke HTTP se HTTPS aur trailing-slash URL variants canonical URL par sahi pohanchte hain; zaroorat par redirects configure karein.
+3. `robots.txt` aur XML sitemap check karein:
+   - Sitemap mein sirf canonical, index karne layak URLs hon.
+   - Har naya SEO landing page sitemap mein shamil ho.
+   - Sitemap mein purane, duplicate, ya 404 URLs na hon.
+4. Mobile par Home, Services, Contact aur course pages check karein: text, navigation, tap targets, images, forms, phone aur WhatsApp links.
+5. PageSpeed Insights/Lighthouse se mobile performance baseline lein; pehle sab se slow ya bari images optimize karein.
+6. Existing LocalBusiness structured data ko Schema Markup Validator se check karein. Business name, phone, address, map, aur service-area details owner se verify karwayein.
+7. Page titles/descriptions, H1, canonical, images ke alt text, aur page ke actual content ka sample check karein.
+
+### Completion check
+
+- Technical issues ki prioritized list ho: blocker, high, normal.
+- Critical crawl, HTTPS, broken URL, ya mobile conversion issues fix ya ticket ho chuke hon.
+- Sitemap mein sirf intended URLs hon.
+- Live schema business ki verified information se match kare.
+
+## Din 15–30: Keyword research aur content map
+
+### Kaam
+
+1. Supplied 40 keywords ko seedha publish plan na samjhein. Search Console queries, Keyword Planner, aur customer enquiries se Lahore ke liye relevant terms validate karein.
+2. Pehle ek manageable set choose karein:
+   - Har confirmed service ke 1 primary keyword.
+   - Har service ke 2–4 relevant supporting phrases.
+   - Training ke liye alag course-intent phrases.
+3. Keywords ko intent aur page ke mutabiq map karein. Ek hi phrase ko multiple pages par target karke cannibalization na banayein.
+4. Har proposed page ka brief banayein: customer ka sawal/need, service scope, Lahore/service-area details, proof/photos, FAQs, CTA, internal links, title, description, aur H1/H2 outline.
+5. Existing routes ko bachayein. Naye URLs banane se pehle check karein ke koi existing route ya indexed URL same intent serve to nahi kar raha. URL change ho to 301 redirect aur sitemap update plan karein.
+
+### Completion check
+
+- Keyword-to-page spreadsheet approved ho.
+- Har page ke primary keyword aur search intent ka faisla ho.
+- Content facts aur service claims owner-approved hon.
+- Volume aur competition ka record ho, ya “data unavailable” mark kiya gaya ho.
+
+## Din 31–60: Pehle landing pages complete karein
+
+### Priority
+
+Pehle woh teen repair offerings jinka website par pehle se zikr hai:
+
+1. Hybrid Solar Inverter PCB Repair — misaali path: `/hybrid-inverter-pcb-repair/`
+2. Inverter AC PCB Repair — misaali path: `/inverter-ac-pcb-repair/`
+3. Fridge Kit PCB Repair — misaali path: `/fridge-kit-pcb-repair/`
+
+Paths examples hain; existing URLs aur deployment behavior check karke final karein.
+
+### Har page mein shamil karein
+
+- Unique, descriptive title, meta description, aur ek clear H1.
+- Original explanation: service kis cheez ke liye hai, diagnosis/repair ka process, limitations, aur customer ko kya tayyari karni chahiye.
+- Sirf verified Lahore service-area aur turnaround/warranty claims.
+- Real repair/workshop image aur descriptive alt text.
+- Relevant FAQs aur answers; FAQ content ko search-result feature ki guarantee na samjhein.
+- Phone/WhatsApp CTA aur Contact page link.
+- Services index, related service, aur relevant training page se internal links.
+- Unique canonical URL; route, metadata, generated static HTML, aur sitemap sab mein consistency.
+
+600–1,000 words ko fixed requirement na samjhein. Page utna hi lamba ho jitna customer ke sawalat ka useful aur original jawab dene ke liye zaroori hai.
+
+### Additional pages
+
+UPS, solar installation, batteries, ya net metering landing pages sirf owner confirmation ke baad banayein. Agar service offer nahi hoti to keyword ke liye page na banayein.
+
+### Completion check
+
+- Teen pages live hon aur mobile par sahi render hon.
+- Har page ka unique metadata, H1, canonical, CTA aur useful original copy ho.
+- Navigation/internal links, static HTML generation, aur sitemap updated hon.
+- Build pass ho aur deployed URLs manually verify hon.
+
+## Din 61–75: Local trust aur supporting content
+
+### Kaam
+
+1. Google Business Profile ka business name, address, phone, hours, categories, service list, website link, aur map pin verify karein. Sirf sahi categories/services select karein.
+2. Profile par real workshop aur repair work ki current photos add karein.
+3. Har completed repair ke baad customer se neutral, genuine review ki request karein. Review ke badlay discount ya fabricated review na dein.
+4. Repair pages ke liye waqai repair customers ke testimonials jama karein. Student feedback ko repair review ke taur par present na karein.
+5. Website FAQ ko training aur repair topics mein alag karein; repair FAQs ko mutaliqa repair page par rakhain.
+6. Pehla helpful article publish karein, misal ke taur par “Solar Inverter PCB Faults: Diagnosis aur Repair Kab Zaroori Hai?” — sirf tab jab content technician ke tajurbe se verify ho. Is se relevant service page ko internal link dein.
+7. Baad ke articles customer questions aur actual enquiries se select karein; pehle se banaye hue 10 topics ko bina research ke publish karna zaroori nahi.
+
+### Completion check
+
+- Google Business Profile aur website NAP details match hon.
+- Photos asli hon; review process policy-compliant ho.
+- Article original, reviewed, aur related service page se linked ho.
+
+## Din 76–90: Results check aur next iteration
+
+### Kaam
+
+1. Search Console mein sitemap status, indexed pages, crawl/indexing errors, queries, clicks, impressions, CTR aur position dekhein.
+2. GA4/lead log mein phone, WhatsApp aur form enquiries compare karein; irrelevant ya spam leads alag note karein.
+3. High impressions aur low CTR wale pages ke title/description ko improve karein; high clicks magar low enquiries par page CTA aur service fit review karein.
+4. PageSpeed/Lighthouse aur mobile conversion checks dobara chalayein.
+5. Search Console mein nayi queries dikhain to keyword map update karein; kisi page ko sirf ranking fluctuation par foran rewrite na karein.
+6. Agle 90 din ke liye sirf woh pages/articles prioritize karein jin ka business value, user need, aur service evidence clear ho.
+
+### Report karne ke KPIs
+
+- Indexed intended pages aur unresolved indexing issues.
+- Organic clicks/impressions aur relevant Lahore queries.
+- CTR/position ko context ke saath; yeh akelay business result nahi.
+- Organic phone/WhatsApp/form enquiries.
+- Qualified repair enquiries aur training enquiries alag alag.
+- Mobile performance issues jo conversions ko rok rahe hon.
+
+Pehle baseline hasil karein, phir realistic targets set karein. SEO traffic ya ranking ki guarantee nahi di ja sakti.
+
+## Owner aur team responsibilities
+
+| Role | Zimmedari |
+|---|---|
+| Business owner/technician | Services, coverage, facts, photos, business profile, aur claims approve karna |
+| SEO/content | Keyword validation, keyword map, page briefs, useful content, monthly reporting |
+| Developer | Routes, metadata, static page generation, sitemap, redirects, schema, mobile/technical fixes |
+
+Chhoti team mein ek shakhs kai zimmedariyan le sakta hai, lekin service facts ka final approval business owner se hona chahiye.
+
+## Is roadmap ke mutabiq pehla action
+
+Owner se services aur coverage confirm karwayein; phir Search Console/property aur current deployment status verify karein. In dono ke baghair keyword-page map ya naye service claims finalize na karein.

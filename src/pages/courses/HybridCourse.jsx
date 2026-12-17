@@ -103,6 +103,11 @@ const HybridCourse = () => {
               PCBs and professional diagnostic equipment.
             </p>
 
+            <p className="mx-auto mt-3 max-w-3xl text-sm leading-7 text-slate-300">
+              Available online and in person at our Lahore training institute.
+              Contact us to discuss the course format and enrollment.
+            </p>
+
             {/* Buttons */}
 
             <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">

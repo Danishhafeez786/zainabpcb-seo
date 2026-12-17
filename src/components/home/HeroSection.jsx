@@ -56,6 +56,11 @@ const HeroSection = () => {
 
             </p>
 
+            <p className="mt-3 max-w-2xl text-base leading-7 text-slate-600">
+              Choose in-person PCB repair training in Lahore or online
+              training. Contact us to ask about course options and enrollment.
+            </p>
+
             {/* Features */}
 
             <div className="mt-10 grid gap-4 sm:grid-cols-2">

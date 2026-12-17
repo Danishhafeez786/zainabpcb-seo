@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import businessInfo from "../data/businessInfo";
 import seoMetadata from "../data/seoMetadata";
 
 const setMeta = (attribute, key, content) => {
@@ -20,13 +21,15 @@ const SeoHead = () => {
   useEffect(() => {
     const route = pathname.replace(/\/+$/, "") || "/";
     const metadata = seoMetadata[route] || seoMetadata["/"];
-    const canonicalUrl = `${window.location.origin}${route === "/" ? "/" : `${route}/`}`;
+    const canonicalUrl = `${businessInfo.siteUrl}${route === "/" ? "/" : `${route}/`}`;
 
     document.title = metadata.title;
     setMeta("name", "description", metadata.description);
     setMeta("property", "og:title", metadata.title);
     setMeta("property", "og:description", metadata.description);
     setMeta("property", "og:url", canonicalUrl);
+    setMeta("property", "og:site_name", businessInfo.name);
+    setMeta("property", "og:locale", "en_PK");
     setMeta("name", "twitter:card", "summary");
     setMeta("name", "twitter:title", metadata.title);
     setMeta("name", "twitter:description", metadata.description);

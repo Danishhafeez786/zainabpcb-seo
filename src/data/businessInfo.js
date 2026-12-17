@@ -1,5 +1,6 @@
 const businessInfo = {
   name: "Zainab PCB Repairing & Training",
+  siteUrl: "https://zainabpcb.com",
   displayAddress:
     "House No. 4, Street 1, Bank Stop, Chungi, Amer Sidhu, Gulshan Yaseen Colony, Lahore, 54810, Pakistan",
   streetAddress:

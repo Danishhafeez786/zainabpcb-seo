@@ -12,13 +12,26 @@ const baseHtml = readFileSync(join(distDirectory, "index.html"), "utf8");
 const assetManifest = JSON.parse(
   readFileSync(join(distDirectory, ".vite", "manifest.json"), "utf8")
 );
-const siteUrl = "https://zainabpcb.com";
+const siteUrl = businessInfo.siteUrl;
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
+  "@id": `${siteUrl}/#business`,
   name: businessInfo.name,
   url: `${siteUrl}/`,
+  description:
+    "PCB repair training and repair services in Lahore, with online training available.",
   telephone: businessInfo.phoneInternational,
+  logo: `${siteUrl}/${assetManifest["src/assets/images/logo.png"].file}`,
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: 31.4397748,
+    longitude: 74.3569402,
+  },
+  areaServed: [
+    { "@type": "City", name: "Lahore" },
+    { "@type": "AdministrativeArea", name: "Punjab" },
+  ],
   address: {
     "@type": "PostalAddress",
     streetAddress: businessInfo.streetAddress,
@@ -33,6 +46,7 @@ const organizationSchema = {
     businessInfo.googleBusinessProfileUrl,
   ],
 };
+const schemaMarkup = `<script type="application/ld+json">${JSON.stringify(organizationSchema)}</script>`;
 
 const escapeHtml = (value) =>
   value
@@ -48,13 +62,15 @@ const createPageHtml = (route, metadata, AppRoutes) => {
     `<meta name="description" content="${escapeHtml(metadata.description)}" />`,
     `<link rel="canonical" href="${canonicalUrl}" />`,
     `<meta property="og:type" content="website" />`,
+    `<meta property="og:site_name" content="${escapeHtml(businessInfo.name)}" />`,
+    `<meta property="og:locale" content="en_PK" />`,
     `<meta property="og:title" content="${escapeHtml(metadata.title)}" />`,
     `<meta property="og:description" content="${escapeHtml(metadata.description)}" />`,
     `<meta property="og:url" content="${canonicalUrl}" />`,
     `<meta name="twitter:card" content="summary" />`,
     `<meta name="twitter:title" content="${escapeHtml(metadata.title)}" />`,
     `<meta name="twitter:description" content="${escapeHtml(metadata.description)}" />`,
-    `<script type="application/ld+json">${JSON.stringify(organizationSchema)}</script>`,
+    schemaMarkup,
   ].join("\n    ");
 
   const appMarkup = renderToString(
